@@ -1,7 +1,7 @@
 {
   "supported_ubuntu_versions": {
     "22.04": {
-      "base_ami": "ami-0dd03e7c74c1c98c7",
+      "base_ami": "ami-08d168ffde4f9a9e7",
       "recipe_version": "0.0.18",
       "components": [
         {
