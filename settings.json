@@ -35,8 +35,8 @@
       ]
     },
     "24.04": {
-      "base_ami": "ami-057b46c043e81dcf4",
-      "recipe_version": "0.0.7",
+      "base_ami": "ami-0df847fc3a957d8a3",
+      "recipe_version": "0.0.8",
       "components": [
         {
           "name": "ubuntu_upgrades_24",
